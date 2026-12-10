@@ -8,6 +8,8 @@ permalink: /contact/
 
 We'd love to hear from you. Reach out to MIRA Forward New England.
 
+Sign up for email updates: [bit.ly/joinMIRAforward](https://docs.google.com/forms/d/e/1FAIpQLSdvGZC7tIeFAf5Tezht6rYVQh6TEW97MzKcONqd6LGKksOUXw/viewform)
+
 ### Get in Touch
 
 For general inquiries, please contact us through MIRA Coalition.
